@@ -134,7 +134,7 @@ Then back to total_black. And a loss of the passage_of_time.
 
 They wake me, to see my mother - just in case I die. I see the ceiling as I'm  rushed to surgery.
 
-She is on my right side, and she is a mess. Crying and scrambled. But I speak to her with clarity, and joy - that returned from far_away.
+She is on my right side, and she is a mess. Crying and scrambled. But I speak to her with clarity, and joy - that returns from far_away.
 
 She says, "you are dying". And I was disappointed, this was her choice of last_words, because it is a discouraging projection. And is inaccurate - surrounded by blue_hue - feeling stronger than ever!
 
