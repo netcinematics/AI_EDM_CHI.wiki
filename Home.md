@@ -96,7 +96,6 @@ The personal_guide appears, at my left. "OK, we are going back!" Confirming, the
 
 And we zap back to earth.
 
-
 ### returning to life
 
 I sit up in the ambulance, seeing clearly out the back doors.
@@ -167,15 +166,19 @@ I mutter aloud, before I look up, and back to the autumn tree,
 
 > "I promise... I will remember!"
 
-### fast forward to now
+### fast forward to an old man
 
 I am 46 with a heart condition.
 
-Without surgery I will die in days or weeks. Leaving a wife and two teen kids. 
+Without surgery I will die in days or weeks. Leaving a wife and two teens. 
 
 It happens suddenly.
 Am I really dying right now?
-I am in denial. And feel the "spinning" again.
+I am in denial. 
+
+Alone I scream, "I am not sick!" And "I am going home!" Then I feel the "spinning" again. 
+
+> And a "POP" from denial, to full acceptance.
 
 While in surgery, everything is total_black, and I lose track of TIME. 
 
@@ -183,11 +186,17 @@ There is no NDE, because of the medications. But there was a powerful  premoniti
 
 A strong feeling of "not ready". And that "they won't take me".
 
-Then a premonition, 3 times, of a black_bridge under moonlight.
+> Then a premonition, of a black_bridge under moonlight.
 
 > I am "not ready" to pass across that black_bridge yet.
 
-I see it each time, in my sleep - with a different guide. A new_guide. I will not pass that bridge - at this time.
+I see it 3 times, in my sleep - as a different guide. A new_guide. Becons me me.
+
+> "I will not pass that bridge - at this time. I have more to do."
+
+### the memory
+
+> This is when, "I remember!"
 
 
 
