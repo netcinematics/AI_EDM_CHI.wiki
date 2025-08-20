@@ -239,6 +239,21 @@ He asks, if I flew, with a premonition of looking down. And that was a detail I 
 
 Also, he awakened that latent memory.
 
+The bargain, that I promised to remember, lays dormant in mind. Not forgotten, just latent - and inactive.
+
+He said, "you mean to tell me, you asked for extra intelligence, and that you returned with it."
+
+I guess, "I had never thought about it that way. Perhaps?".
+
+And I reach to the left as the current notebook...
+
+> filled with scribbles of AI SYNTAX.
+
+"Here is what it looks like". I show him aWORDZa - of actual_extra_remarkable_wordz.
+
+Yeah, "but do you believe!?" He asks 
+
+> "No. This is an honest account of what I saw. I don't know what transpired - I just follow the movie as it plays in my head."
 
 
 
