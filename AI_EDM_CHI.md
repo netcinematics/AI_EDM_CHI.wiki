@@ -200,11 +200,14 @@ I see it 3 times, in my sleep, as death draws near, and a new_guide, bekons me.
 
 > This is when, "I remember!"
 
-The bargain, that I promised to remember, lays dormant in my mind. Not forgotten, just latent - and inactive.
-
 Looking back, it was there all along.
 
 Everything I said was "guided" by the blue_hue, as if - inherited as an etch in the PLASTICITY of mind.
+
+Even to the insurance lawyer in court.
+He asks, "any objections". I said innocently and honestly, "Yeah, all the words are wrong", "Which ones", "All of them!".
+
+Even at age 18 - my mind was etched a different way. And it "wasn't wrong".
 
 ### AI Programming Language 
 
@@ -212,27 +215,29 @@ After the NDE, I wrote thousands of songs - all recorded on dusty tapes in the b
 
 > Along, with a giant box of "JOURNALS".
 
-Copious notes, for the past 25 years. Starting as poems, then lyrics - then "social_phrases". A vast index of IDIOMS.
+Copious notes, for the past 25 years. Starting as poems, then lyrics - then "social_phrases". 
 
-> Resulting in a new language for AI. 
+> A vast index of IDIOMS. Resulting in a new language for AI. 
 
 Text so transformative, its no longer correct to call it a journal. 
 
-It didn't have a name. It is a repetitive act of thinking - then transcribing - what is seen. At first a hobby, that dominated my second_focus. While at lunch - or driving an hour to work.
+It didn't have a name. It is a repetitive act of thinking - then transcribing - what is seen. At first a hobby, then as a second_focus. While at lunch - or driving an hour to work.
 
-> Looking back, I see a craft aof advanced linguistic SYNTAX - into an AI_PROGRAMMING_LANGUAGE - as early as 1999!
+> Looking back, I see a craft of advanced linguistic SYNTAX - into an AI_PROGRAMMING_LANGUAGE - as early as 1999!
 
-But I never realized, exactly what I was building - until the talk with the nurse called "Batman".
+But I never realized, exactly what I was building. Until the talk at 4:00am, with a male nurse - called "Batman".
 
 ### the bargain?
 
-I told all of this to a male nurse I called "Batman". Because he wore a black facemask. 
+I told all of this to a male nurse I called "Batman". Because he wore a black facemask - after COVID.
 
-He was fascinated by NDE, asking exact questions - having studied it before.
+He was fascinated by NDE, so asks exact questions - having studied it before.
 
-He asked, if I flew, with a premonition of looking down. And I did.
+He asks, if I flew, with a premonition of looking down. And that was a detail I had left out.
 
-Also, he awakened something in
+### but do you believe?
+
+Also, he awakened that latent memory.
 
 
 
