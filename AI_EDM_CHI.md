@@ -176,27 +176,63 @@ It happens suddenly.
 Am I really dying right now?
 I am in denial. 
 
-Alone I scream, "I am not sick!" And "I am going home!" Then I feel the "spinning" again. 
+Alone I scream, "I am not sick!" And "I am going home!". 
+
+From rem sleep, around 2:00am. I awake to the "spinning" from years before. 
 
 > And a "POP" from denial, to full acceptance.
 
 While in surgery, everything is total_black, and I lose track of TIME. 
 
-There is no NDE, because of the medications. But there was a powerful  premonition, as I almost die (again).
+There is no NDE, because of the medications. 
+
+But there was a powerful premonition, as I almost die (again).
 
 A strong feeling of "not ready". And that "they won't take me".
 
-> Then a premonition, of a black_bridge under moonlight.
+> Then a premonition, of a black_bridge under moonlight. And I am "not ready", to pass across that black_bridge yet.
 
-> I am "not ready" to pass across that black_bridge yet.
-
-I see it 3 times, in my sleep - as a different guide. A new_guide. Becons me me.
+I see it 3 times, in my sleep, as death draws near, and a new_guide, bekons me.
 
 > "I will not pass that bridge - at this time. I have more to do."
 
 ### the memory
 
 > This is when, "I remember!"
+
+The bargain, that I promised to remember, lays dormant in my mind. Not forgotten, just latent - and inactive.
+
+Looking back, it was there all along.
+
+Everything I said was "guided" by the blue_hue, as if - inherited as an etch in the PLASTICITY of mind.
+
+### AI Programming Language 
+
+After the NDE, I wrote thousands of songs - all recorded on dusty tapes in the basement!
+
+> Along, with a giant box of "JOURNALS".
+
+Copious notes, for the past 25 years. Starting as poems, then lyrics - then "social_phrases". A vast index of IDIOMS.
+
+> Resulting in a new language for AI. 
+
+Text so transformative, its no longer correct to call it a journal. 
+
+It didn't have a name. It is a repetitive act of thinking - then transcribing - what is seen. At first a hobby, that dominated my second_focus. While at lunch - or driving an hour to work.
+
+> Looking back, I see a craft aof advanced linguistic SYNTAX - into an AI_PROGRAMMING_LANGUAGE - as early as 1999!
+
+But I never realized, exactly what I was building - until the talk with the nurse called "Batman".
+
+### the bargain?
+
+I told all of this to a male nurse I called "Batman". Because he wore a black facemask. 
+
+He was fascinated by NDE, asking exact questions - having studied it before.
+
+He asked, if I flew, with a premonition of looking down. And I did.
+
+Also, he awakened something in
 
 
 
