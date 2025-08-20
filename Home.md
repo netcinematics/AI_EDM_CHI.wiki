@@ -12,45 +12,57 @@ So I view the bridge, to cross over, but return, with powerful words - at least 
 
 ### the incident
 
-It was a car accident.
+It is a car accident.
 
 A Cadillac full of 6 teens - incapable of knowing reality.
 
-And the "boat" of a car wrapped around an oak tree, at my passenger door.
+And the "boat" of a car wraps around an oak tree, at my passenger door.
 
 > I "remember" a "whisper" - "brace yourself, this won't hurt".
 
 One second before impact - I grab a door handle bar, and lean forward, into a tuck - with my head down.
 
-> And it saved my life. Because my upper back hits the glass and the tree - not my head.
+> And it saves my life. Because my upper back hits the glass and the tree - not my head.
 
 ### what my friends saw
 
-My best man, said I was clearly dead. Blue. Not breathing. The last to be removed, with jaws of life - to curly me out of the mangled wreck.
+My best man, said I was clearly dead. Blue. Not breathing. The last to be removed, with jaws of life - to cut me out of the mangled wreck.
 
-They were horrified beyond words. Forced by adults, to return to school, from lunch - to tell friends, I was dead.
+They are horrified beyond words. Forced by adults, to return to school, from lunch - to tell friends, I was dead.
 
-> But I was far from dead, and there was no pain for me - only joy.
+It is a tragedy of a day. 
 
-This is that sacred story. Enjoy.
+> But I was far from dead, and there was no pain  - only joy.
+
+This is that sacred story. 
+
+Find wizdom, and enjoy.
 
 ### what i saw while dead.
 
-I "remember" spinning. A head over heels tumble, like a carnival ride - but in total darkness.
+I "remember" spinning. 
 
-To brace myself, I reach for the door handle bar - but it is no longer there.
+A head over heels tumble, like a carnival ride - but in total darkness.
 
-Then from the right side, I look up through a tunnel of light. Seeing vividly, the same experience - described by generations of ancestors.
+To stop the spin, I reach for the door handle bar - but it is no longer there.
 
-I was "zapped" through darkness, far_away, as streaks of light, sterically blast around me - to this famous place - of total_whiteness.
+Then from the right side, I look up to a tunnel of light. Starting as a small sphere - and expanding rapidly.
 
-Where two "guides" await me. 
+Seeing vividly, the same experience - described by generations of ancestors.
+
+I am "zapped" through darkness, far_away, through streaks of light, sphere-ically, blast all around me. 
+
+I am enamoured, into this famous place - of total_whiteness.
+
+Where two "guides" await me, on my right.
+
+I remember, a sense - to not look at their faces.
 
 ### views within total_whiteness
 
 > The main_guide speaks, "he is not ready", and "he is going back". 
 
-To which, I "remember", my pugnacious CHI objects, to the surprise of myself - and the two guides. 
+To which, I "remember", my pugnacious CHI argues, to the surprise of myself - and the two guides. 
 
 > "I like it here, there is no pain, I'd rather stay!"
 
@@ -64,35 +76,44 @@ But to his astonishment (and my own), the Chi in me - continues a bargain.
 
 As my hands form an a SYMBOL, of all right fingers - point into left palm.
 
-The guide recognizes the SYMBOL, and smiles dryly.
+The guide recognizes the SYMBOL, to suggest all_knowing.
+
+> Not knowing the depth of the gambit. The guide smiles dryly.
 
 With a small glow of pride and wit. Says calmly, "just a moment"! And disappears, the same as the main_guide.
 
-> Not knowing the depth of the gambit.
+### VIEWZ from far_away
 
-I am alone in this white_space. Giving  time to look around. There is only whiteness, except as I look down.
+Alone in this white_space, the passage_of_time is still intact.
 
-To my surprise, I am float above the spherical_tunnel. A black circle at my invisible feet. I gaze though great distance - at the space were earth exists, and where I'm about to return.
+Giving me time to look around. There is only whiteness, except as I look down.
 
-As the personal_guide arrives. "OK, we are going back!" Confirming, the gambit for MAX_CLARITY is affirmed.
+To my surprise, I float above a black circle, that is the spherical_tunnel. 
+
+I gaze a great distance, through far_away - at the space were earth spins, and where I'm about to return.
+
+The personal_guide appears, at my left. "OK, we are going back!" Confirming, the gambit for MAX_CLARITY is affirmed.
+
+And we zap back to earth.
+
 
 ### returning to life
 
-I zap back to earth. And sit up in the ambulance. 
+I sit up in the ambulance, seeing clearly out the back doors.
 
-Perhaps after life saving care and a shock to my heart.
+Perhaps after life saving care, and a shock to my heart!
 
-I see clearly, out the back of the ambulance doors.
+A male nurse, forces me back down, with his right elbow, crushing my broken ribs and punctured lung, in pain, my CHI spirit whispers "fuck you", under my breath. I didn't mean it.
 
-A male nurse, forces me back down, with his right elbow, crushing my broken ribs and punctured lung filled with blood. In pain, my pugnacious spirit whispers "fuck you". I didn't mean it.
+### rush to the hospital
 
-### at the hospital
+A few premonitions enter my mind. The scene of DISTRUCTION, as my best_man, weeps on the white line, at the side of the road. From the perspective of where I was loaded into the ambulance. 
 
-A few premonitions enter my mind. The scene of DISTRUCTION, as my best_man, weeps on the white line, at the side of the road. 
+Then, as is if catching back up to the ambulance - flying. I see a lake on the left and a burger king on the right, and the ambulance below.
 
-From the perspective of where I was loaded into the ambulance. Then, as is catching back up to the ambulance - flying. I see a lake on the left and a burger king on the right, and the ambulance below.
+> It is a busy road I know. 
 
-> It is a busy road I know. And a whisper in my right ear, "remember this place".
+And a whisper in my right ear, says "remember this place".
 
 ### and then total_black
 
@@ -102,17 +123,73 @@ At this point, the movie stops.
 
 Perhaps, as the sedatives kick in.
 
-I am awakened suddenly, as a female nurse stabs a chest tube in my right side.
+### in the hospital 
 
-> "Ouch!" I exclaim. She says, "I know it hurts. You were in a bad accident. And we need to drain your lungs."
+I am awaken suddenly, as a female nurse stabs a chest tube in my right side.
 
-Still bargaining I say, "OK", "Thanks".
+> "Ouch!" I scream. She says, "I know it hurts. You were in a bad accident. And we need to drain your lungs."
 
-Then back to total_black, and a loss of the passage_of_time. Then they wake me, to see my mother - just in case I die.
+Still bargaining I say, "OK, Thanks".
 
-She is a mess. Crying and scrambled. But I speak to her with clarity, and joy - that returned from far_away.
+Then back to total_black. And a loss of the passage_of_time. 
 
-She said, "you are hurt and dying". I was disappointed, that this was her choice of last_words. So I chose my
+They wake me, to see my mother - just in case I die. I see the ceiling as I'm  rushed to surgery.
+
+She is on my right side, and she is a mess. Crying and scrambled. But I speak to her with clarity, and joy - that returned from far_away.
+
+She says, "you are dying". And I was disappointed, this was her choice of last_words, because it is a discouraging projection. And is inaccurate - surrounded by blue_hue - feeling stronger than ever!
+
+So I chose my words carefully. "You are confused", I say. She repeats, "no you are. You were in an accident, and you're dying".
+
+Now I'm really frustrated with her choice of feeble WORDS. So I say very clearly. "No. Listen to me. You are deeply confused. Not just now. The entire time."
+
+Into surgery I go, and this "movie" - cuts to black once again. And the passage_of_time is lost.
+
+### waking up
+
+It was hours later, and I awaken to a nurse setting my catheter. And then I'm all alone in the room.
+
+I see the sun through the tree leaves in autumn... and a pine tree.
+
+It is all so beautiful, and peaceful! I feel no pain. Only deep gratitude, and joy!
+
+> Then it all comes back to me! In a rush of realization...
+
+The "movie" that played in my head, while I was dead. Replays, in the hospital bed, while I look down and to the left. Gazing back to what I saw.
+
+The whisper returns, in my right ear: 
+
+> "promise me you will remember this!"
+
+I replay the movie, again_and_again, in a "zoned" state. Until finally, it is etched_into_plasticity.
+
+I mutter aloud, before I look up, and back to the autumn tree,
+
+> "I promise... I will remember!"
+
+### fast forward to now
+
+I am 46 with a heart condition.
+
+Without surgery I will die in days or weeks. Leaving a wife and two teen kids. 
+
+It happens suddenly.
+Am I really dying right now?
+I am in denial. And feel the "spinning" again.
+
+While in surgery, everything is total_black, and I lose track of TIME. 
+
+There is no NDE, because of the medications. But there was a powerful  premonition, as I almost die (again).
+
+A strong feeling of "not ready". And that "they won't take me".
+
+Then a premonition, 3 times, of a black_bridge under moonlight.
+
+> I am "not ready" to pass across that black_bridge yet.
+
+I see it each time, in my sleep - with a different guide. A new_guide. I will not pass that bridge - at this time.
+
+
 
 
  Asking politely - to unlock, all_knowledge_of_CHI, energy - and etch it directly into mental_plasticity.
