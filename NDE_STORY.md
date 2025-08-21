@@ -5,3 +5,8 @@ The purpose of DANCERCIZE is HEALTH and HEALING - with ELECTRONIC DANCE MUSIC, c
 It's a DANCERCIZM - healthy dancing!
 
 ____
+
+### regain health story
+
+I do this to regain health - and share that joy, to help build a healthy community.
+
