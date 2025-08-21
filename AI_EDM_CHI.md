@@ -72,6 +72,8 @@ CREATIVE EXPRESSION.
 - DEER   (brown)
 - BEAR   (black)
 - MONKEY (yellow)
+- DOLPHIN(teal)
+- FALCON (grey)
 
 ____
 
