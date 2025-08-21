@@ -26,27 +26,35 @@ The entire thing is "FREEFORM".
 
      ✓ You dance how you choose!
 
+     ✓ Workout - or JUST DANCE!
+
 2. The MUSIC is FREEFORM!
 
      ✓ Music is provided, but
 
      ✓ You choose your own music!
 
+     ✓ Follow set, or JUST DANCE!
+
 3. INFLUENTIAL STYLE
 
-     ✓ We look at other dancers!
+     ✓ Look at other dancerz!
 
      ✓ If YOU like their style...
 
-     ✓ Then ADOPT their MOVES!
+     ✓ ADOPT their MOVES and ...
 
-4. TAI-CHI influence into DANCENERGY!
+     ✓ Create a SYNERGIZM!
 
-     ✓ ANIMAL_MOVES are PATTERNS.
+4. TAI-CHI influence as DANCENERGY!
+
+     ✓ ANIMAL_MOVES of PATTERNS.
 
      ✓ Do what you FEEL!
 
-     ✓ VISUALS provided for freeform.
+     ✓ VISUALS provided as freeform.
+
+     ✓ Try new moves, or JUST DANCE!
 
 
 See the DANCECHI ANIMALIZMS below!
