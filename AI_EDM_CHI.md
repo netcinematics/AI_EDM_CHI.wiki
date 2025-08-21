@@ -257,7 +257,7 @@ Yeah, "but do you believe!?" He asks
 
 
 
- Asking politely - to unlock, all_knowledge_of_CHI, energy - and etch it directly into mental_plasticity.
+ Asking politely - to unlock, all_knowledge_of_CHI, energy - as etch  directly to mental_plasticity.
 
 Asking basically,  
 
@@ -266,8 +266,5 @@ Asking basically,
 - And what is the METASTATE on Earth? 
 - If I am to return? 
 - Send me back with Clear_Viewz!
-
-
-He or She, disappears - into the pure_whiteness, as the main_guide before. 
 
 I ask for brilliant blue hue, as a release from PAIN - with clear_view of all_human_confuzion.
