@@ -182,3 +182,7 @@ ____
 > "And I am [ANIMAL of your choice]."
 
 > "And I like/love [food or hobby]."
+
+## license
+
+Use of this software, means user agrees to first stretch before dance, and to not attempt any movement that may cause injury, and that user will not move in ways that cause self injury and user will not hold creators, contributors, or anyone else liable for causing themselves any injury. User agrees to take cool down breaks and determine their own level of difficulty and limit their effort to within healthy extent.
