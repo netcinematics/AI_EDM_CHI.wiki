@@ -116,6 +116,12 @@ ____
 
 - Bear claws, left to right
 
+- swat bats
+
+- clear spiderwebs
+
+- clean body energy
+
 #### HIPS
 
 - Horse Stance
@@ -142,3 +148,23 @@ ____
 - Monkey roll
 
 - Monkey wheel
+
+## BREAKS
+
+- water break
+
+- chat break
+
+- book break
+
+- yoga break
+
+### tribal intro ritual
+
+- intro shout, affirmations 
+
+> "Hey, I'm [NAME, KNICKNAME]!"
+
+> "And I am [ANIMAL of your choice]."
+
+> "And I like/love [food or hobby]."
