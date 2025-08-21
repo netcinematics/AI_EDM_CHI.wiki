@@ -60,3 +60,8 @@ Based on ancient Tai-chi movements, released into NON-RIGID FREEFORM CREATIVE EX
 - CRANE
 - MANTIS
 - TIGER
+- DEER
+- BEAR
+- MONKEY 
+
+____
