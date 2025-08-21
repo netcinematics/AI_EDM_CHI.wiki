@@ -116,11 +116,8 @@ ____
 
 - Bear claws, left to right
 
-- swat bats
+- Sunrise and Sunsets
 
-- clear spiderwebs
-
-- clean body energy
 
 #### HIPS
 
@@ -149,7 +146,23 @@ ____
 
 - Monkey wheel
 
+- Monkey hands
+
+- Elephant trunk, tide to side, up dwn.
+
+- swat bats
+
+- clear spiderwebs
+
+- clean body energy
+
+- bear cub walk
+
 ## BREAKS
+
+- rooster squat
+
+- turtle shell
 
 - water break
 
@@ -158,6 +171,7 @@ ____
 - book break
 
 - yoga break
+
 
 ### tribal intro ritual
 
