@@ -66,12 +66,12 @@ ____
 Based on ancient Tai-chi movements, released into NON-RIGID FREEFORM of 
 CREATIVE EXPRESSION.
 
-- CRANE
-- MANTIS
-- TIGER
-- DEER
-- BEAR
-- MONKEY 
+- CRANE  (pink)
+- MANTIS (green)
+- TIGER  (orange)
+- DEER   (brown)
+- BEAR   (black)
+- MONKEY (yellow)
 
 ____
 
@@ -83,3 +83,62 @@ ____
 
 - PHONE SHOWS you MOVES!
 
+____
+
+### BODY_MOVES
+
+#### STRETCH
+
+- hold any position, gently
+
+#### HEAD
+
+- Sun and Moon
+
+- Tick Tock
+
+- Tiger hunt
+
+
+#### ARMS
+
+- Paint the Sky
+
+- Self Hug
+
+- Spread Wings
+
+- Energy Ball, Up and Down
+
+- Energy Ball, Side to Side
+
+- Mantis curls, dwn to up and back
+
+- Bear claws, left to right
+
+#### HIPS
+
+- Horse Stance
+
+- Mantis Stance 
+
+- Crane Stance
+
+- Tiger Stance
+
+- Deer Stance
+
+- Bear Stance
+
+#### LEGS
+
+- Crane Toe touch
+
+- Tiger Squat jump
+
+
+#### ADVANCED 
+
+- Monkey roll
+
+- Monkey wheel
