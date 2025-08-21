@@ -187,4 +187,4 @@ ____
 
 ## license
 
-Use of this software, means user agrees to first stretch before dance, and to not attempt any movement that may cause injury, and that user will not move in ways that cause self injury and user will not hold creators, contributors, or anyone else liable for causing themselves any injury. User agrees to take cool down breaks and determine their own level of difficulty and limit their effort to within healthy extent. If user is dizzy, lightheaded or any other symptoms they will sit down and drink water.
+Use of this software, means user agrees to first stretch before dance, and to not attempt any movement that may cause injury, and that user will not move in ways that cause self injury and user will not hold creators, contributors, or anyone else liable for causing themselves any injury. User agrees to hold creators harmless in all ways under the law. User agrees to take cool down breaks and determine their own level of difficulty and limit their effort to within healthy extent. If user is dizzy, lightheaded or any other symptoms they will sit down and drink water.
