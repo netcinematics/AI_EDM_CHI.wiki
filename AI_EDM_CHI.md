@@ -63,7 +63,8 @@ ____
 
 ### ANIMALIZMS 
 
-Based on ancient Tai-chi movements, released into NON-RIGID FREEFORM CREATIVE EXPRESSION.
+Based on ancient Tai-chi movements, released into NON-RIGID FREEFORM of 
+CREATIVE EXPRESSION.
 
 - CRANE
 - MANTIS
@@ -73,3 +74,12 @@ Based on ancient Tai-chi movements, released into NON-RIGID FREEFORM CREATIVE EX
 - MONKEY 
 
 ____
+
+### AI GENERATED - DANCEAPPZ!
+
+- DANCE with your phone in hand!
+
+- DANCE to the TRIBE_JAMZ
+
+- PHONE SHOWS you MOVES!
+
