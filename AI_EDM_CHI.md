@@ -141,6 +141,22 @@ ____
 
 - Tiger Squat jump
 
+### HANDS
+
+- Pinch
+
+- Poke
+
+- Pray
+
+- Comb
+
+- Cut
+
+- Cup
+
+- Flow
+
 
 #### ADVANCED 
 
@@ -173,6 +189,11 @@ ____
 - book break
 
 - yoga break
+
+### method
+
+Positive_renfro
+Negative_Renfro
 
 
 ### tribal intro ritual
