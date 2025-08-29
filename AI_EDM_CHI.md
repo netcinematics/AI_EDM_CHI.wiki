@@ -135,8 +135,6 @@ ____
 
 - Bear Stance
 
-- Rooted Stance
-
 #### LEGS
 
 - Crane Toe touch
